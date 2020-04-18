@@ -1,5 +1,5 @@
 > Last edited: 18-04-20 by William Rousseau
-> Author: Étienne Bellerose & William Rousseau
+> Author: William Rousseau
 
 
 
