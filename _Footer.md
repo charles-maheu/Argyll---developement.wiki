@@ -1,0 +1,1 @@
+_More technical details and complete Bill Of Materials can be found in the related folder structure._
