@@ -5,7 +5,7 @@ All Input must be write between start markers and end markers: ```<function> <dr
 
 When you call a function, you enter in a loop and you can't come back until you send ```<back>```
 
-#Functions
+# Functions
 ## position SECTION
  ```
   <position> ---------------------------------------> To enter in the position loop 
