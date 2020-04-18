@@ -1,9 +1,9 @@
 # Argyll - Robot Gripper with rotational wrist
-This document contains all files and instructions necessary to reproduce the physical assemply of the robot gripper
+This page contains information necessary to reproduce the physical assemply of the robot gripper. For part files and assembly instructions, go ([here](https://github.com/charles-maheu/Argyll---developement/tree/master/Robot%20gripper))
 
 ## 1. Summary
 
-   This is a linear gripper made for picking small to medium light objects. It works on its own but is most useful at the end of a robotic arm on a standard 90 degrees bracket.
+   This is a linear gripper made for picking small to medium light objects. It works on its own but is most useful at the end of a robotic arm. It is made to mount on a standard 90 degrees bracket.
    This gripper is composed of too main structures: the wrist and the gripper.
 
 ## 2. Functionalities
