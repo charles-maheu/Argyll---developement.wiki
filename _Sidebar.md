@@ -1,5 +1,5 @@
 **Wiki content :**
-* **[[Home page|https://github.com/charles-maheu/Argyll---developement/wiki]]**
+* **[[Home|https://github.com/charles-maheu/Argyll---developement/wiki]]**
 * [[Hardware|https://github.com/charles-maheu/Argyll---developement/wiki/Hardware]]
   * [[Drawer|https://github.com/charles-maheu/Argyll---developement/wiki/Hardware-Gripper]]
   * [[Gripper|https://github.com/charles-maheu/Argyll---developement/wiki/Hardware-Gripper]]
