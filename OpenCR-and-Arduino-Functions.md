@@ -6,7 +6,7 @@ All Input must be write between start markers and end markers: ```<function> <dr
 When you call a function, you enter in a loop and you can't come back until you send ```<back>```
 
 # Functions
-## position SECTION
+## position section
  ```
   <position> ---------------------------------------> To enter in the position loop 
             |<motors> ------------------------------> To move Joint by Joint   
@@ -28,7 +28,7 @@ When you call a function, you enter in a loop and you can't come back until you 
             |                 |<back> --------------> To return to the position loop         
             |<back> --------------------------------> To return to the main loop
    ```                              
- ## function SECTION  
+ ## function section  
  ```
     <function> -------------------------------------> To enter in the function loop
               |<drawer> ----------------------------> To Open or Close the Drawer 
@@ -52,7 +52,7 @@ When you call a function, you enter in a loop and you can't come back until you 
               |         |<back> --------------------> To return to the function loop                             
    ```                                             
                                                
- ## LIST OF ALL FUNCTIONS ONLY USED BY SERIAL MONITOR:                                              
+ ## List of all functions only for Serial monitor or Terminal Window                                             
  ```                                            
     <setspeed><X> ----------------------------------> To modify the speed at X
                         
