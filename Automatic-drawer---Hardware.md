@@ -1,4 +1,4 @@
-# Automatic drawer control mechanism - Hardware
+# Hardware setup
 The mechanic assembly is based on the [XM430-W350-T Dynamixel smart actuator from Robotis](http://emanual.robotis.com/docs/en/dxl/x/xm430-w350/). The motor provides plenty of torque, as well as feedback on the force, the speed and the position which allows for easier control. To sum up, it presents itself as a reliable, although very expensive solution.
 
 ## Drawer mechanism setup
