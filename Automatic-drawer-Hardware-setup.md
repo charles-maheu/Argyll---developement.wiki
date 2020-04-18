@@ -82,3 +82,5 @@ The picture shows the circuit with the OpenCr board. In the .brd files, the boar
 |GND| black wire|
 
 ![reer_switch_circuit.PNG](images/reer_switch_circuit.PNG)
+___
+[[images/reer_switch_circuit.PNG]]
