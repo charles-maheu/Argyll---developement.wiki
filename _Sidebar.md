@@ -1,0 +1,1 @@
+Some of the parts of this project only have a software or hardware part. Integration of all the components is described in the home wiki page.
