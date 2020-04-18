@@ -4,6 +4,8 @@
 
 
 ## Raspberry Pi Setup :
+The RaspberryPi is used to sending and receiving Data from to Android App to the OpenCr card. Also, it is used to save The Data of the positions to a csv files named Data.JSON. The RaspberryPi start the bluetooth connection and the Main program for the data transmission on startup.
+
 
 ### 1. Python3 IDLE
 you need to download the Python3 IDE.
