@@ -2,8 +2,6 @@ Last edited:18-04-2020 by William Rousseau
 
 # Description
 All Input must be write between start markers and end markers: ```<function> <drawer> <open>```
-  
-IF YOU HAVE NO SAVINGFILE OR NOT CONNECTED TO A RASPBERRY PI, PUT ```SavingFile=false``` at line 90
 
 When you call a function, you enter in a loop and you can't come back until you send ```<back>```
 
