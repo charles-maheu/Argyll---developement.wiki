@@ -48,7 +48,7 @@ If necessary, here are the steps to do that :
 | mm :| inches :|
 |-|-|
 |[[images/SW_modifications_mm.png]]|[[images/SW_modifications.png]]|
-
+[[images/SW_modifications.png]]
 6. The assembly should update itself. Some *Mates* might need to be fixed.
 
 #### 1.4. Heavier CAD modifications
@@ -80,7 +80,5 @@ The picture shows the circuit with the OpenCr board. In the .brd files, the boar
 |Digital pin 13 | gray wire|
 |5V | red wire|
 |GND| black wire|
-
-![reer_switch_circuit.PNG](images/reer_switch_circuit.PNG)
 ___
 [[images/reer_switch_circuit.png]]
