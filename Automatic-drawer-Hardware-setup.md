@@ -48,6 +48,7 @@ If necessary, here are the steps to do that :
 | mm :| inches :|
 |-|-|
 |[[images/SW_modifications_mm.png]]|[[images/SW_modifications.png]]|
+
 [[images/SW_modifications.png]]
 6. The assembly should update itself. Some *Mates* might need to be fixed.
 
