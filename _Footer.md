@@ -1,1 +1,1 @@
-_More technical details and complete Bill Of Materials can be found in the main project's related folder structure._
+_More technical details and complete Bill Of Materials can be found in the main project's folder structure._
