@@ -27,9 +27,9 @@ FIRST, Make sure that the OpenCR card is connected and has the right code in it.
 python3 /home/pi/Argyll---developement/Software/Code_For_RaspberryPi/Main.py
 ```
 
-Where /home/pi/Argyll---developement/Software/Code_For_RaspberryPi/ is the direction of your file. It may change, depends on where you downloaded it. Check the line below to see where it is:
+Where /home/pi/Argyll---developement/Software/Code_For_RaspberryPi/ is the direction of your file. It may change, depends on where you downloaded it. Check the line in Folders to know exactly.
 
-PUT THE PICTURE OF THE LINE
+
 
 ### 4. Start the program on StartUp
 
