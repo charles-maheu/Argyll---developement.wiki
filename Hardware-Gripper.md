@@ -1,5 +1,5 @@
 # Argyll - Robot Gripper with rotational wrist
-This page contains information necessary to reproduce the physical assemply of the robot gripper. For part files and assembly instructions, go ([here](https://github.com/charles-maheu/Argyll---developement/tree/master/Robot%20gripper))
+This page contains information necessary to reproduce the physical assemply of the robot gripper. For part files and assembly instructions, go [here](https://github.com/charles-maheu/Argyll---developement/tree/master/Robot%20gripper)
 
 ## 1. Summary
 
