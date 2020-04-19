@@ -28,4 +28,5 @@ Power Supply | PWM Driver
 Positive | V+
 Negative | Grnd
 
-![](Hardware/Circuit.png)
+![github-large](https://github.com/charles-maheu/Argyll---developement/blob/master/Hardware/Circuit.png)
+
