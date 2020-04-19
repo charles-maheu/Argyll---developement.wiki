@@ -1,6 +1,6 @@
 # Circuit
 ### To make the circuit, you need:
- - 1X OpenCR card
+ - 1X [OpenCR card](http://emanual.robotis.com/docs/en/parts/controller/opencr10/)
  - 1X DEL
  - 2X 250ohm resistor
  - 1X [SUNFOUNDER PCA9685 16 CHANNEL 12 BIT PWM SERVO DRIVER](https://www.amazon.ca/gp/product/B014KTSMLA/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
