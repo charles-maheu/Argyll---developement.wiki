@@ -7,3 +7,7 @@ The automatic drawer uses a gear and rack mechanism to precisely control the dra
 The gripper allows for better prehension of common household objects using a gear and rack mechanism. It also incorporates a small servo to action a device to grab ice cubes. The instructions to setup, print and use the gripper are provided below.
 
 - **[[Gripper|https://github.com/charles-maheu/Argyll---developement/wiki/Hardware-Gripper]]**
+
+# Circuit
+
+To connect the servos, the card the Dynamixel and all of the others components.
