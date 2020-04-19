@@ -1,4 +1,7 @@
 # Circuit
+## BEFORE STARTING THE PROGRAM ON THE RASPBERRY PI
+Download the code in the OpenCr card and plug it in the Raspberry Pi
+
 ### To make the circuit, you need:
  - 1X [OpenCR card](http://emanual.robotis.com/docs/en/parts/controller/opencr10/)
  - 1X DEL
@@ -29,4 +32,3 @@ Positive | V+
 Negative | Grnd
 
 ![github-large](https://github.com/charles-maheu/Argyll---developement/blob/master/Hardware/Circuit.png)
-
