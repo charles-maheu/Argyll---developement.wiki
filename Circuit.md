@@ -23,5 +23,10 @@ OpenCR | Bredboard
 5V | Positive
 Grnd | Grnd
 
+Power Supply | PWM Driver
+------------ | ----------
+Positive | V+
+Negative | Grnd
+
 
 ![github-large](https://github.com/charles-maheu/Argyll---developement/blob/master/Hardware/Circuit.png)
