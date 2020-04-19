@@ -46,7 +46,7 @@ For more help, see ([ref.](https://forum.solidworks.com/thread/78786)).
 
 ## 5. Configurating servo motors
 
-**PLACEHOLDER, need to add instructions to upload code for the servo motors**
+To configure the servo motors, see the ([software section](https://github.com/charles-maheu/Argyll---developement/wiki/Software)) of this project.
 
 ## 6. Help
 
