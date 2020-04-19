@@ -3,6 +3,7 @@
 * [[Hardware|https://github.com/charles-maheu/Argyll---developement/wiki/Hardware]]
   * [[Drawer|https://github.com/charles-maheu/Argyll---developement/wiki/Hardware-Drawer]]
   * [[Gripper|https://github.com/charles-maheu/Argyll---developement/wiki/Hardware-Gripper]]
+  * [[Circuit|https://github.com/charles-maheu/Argyll---developement/wiki/Hardware-Gripper]]
 * [[Software|https://github.com/charles-maheu/Argyll---developement/wiki/Software]]
   * [[RaspberryPi|https://github.com/charles-maheu/Argyll---developement/wiki/Software-RaspberryPi]]
   * [[OpenCR or Arduino|https://github.com/charles-maheu/Argyll---developement/wiki/Software-OpenCR-Arduino]]
