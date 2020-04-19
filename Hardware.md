@@ -12,4 +12,4 @@ The gripper allows for better prehension of common household objects using a gea
 
 To connect the servos, the card the Dynamixel and all of the others components.
 
-- **[[Circuit|https://github.com/charles-maheu/Argyll---developement/wiki/Circuit]]**
+- **[[Circuit|https://github.com/charles-maheu/Argyll---developement/wiki/Hardware-Circuit]]**
